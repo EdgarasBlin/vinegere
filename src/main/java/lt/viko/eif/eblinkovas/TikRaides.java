@@ -3,7 +3,7 @@ package lt.viko.eif.eblinkovas;
 public class TikRaides implements Sifravimas {
 
     private static final char[] alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".toCharArray();
-    private final Vinegere vinegere = new Vinegere();
+    private final Vigenere vinegere = new Vigenere();
 
     @Override
     public String sifruoti(String text, String key) {

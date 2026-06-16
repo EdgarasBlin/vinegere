@@ -1,9 +1,9 @@
 package lt.viko.eif.eblinkovas;
 
 
-public class Vinegere {
+public class Vigenere {
 
-    public String logika(String text, String key, char[] alphabet, boolean sifruota) {
+    public String logika(String text, String key, char[] alphabet, boolean sifruoti) {
 
         StringBuilder galutinis = new StringBuilder();
         key = key.toUpperCase();
@@ -17,7 +17,7 @@ public class Vinegere {
                 int keyCharIndex = indexOf(alphabet, key.charAt(keyIndex % key.length()));
                 int newIndex;
 
-                if (sifruota) {
+                if (sifruoti) {
                     newIndex = (alphabetIndex + keyCharIndex) % alphabet.length;
                 } else {
                     newIndex = (alphabetIndex - keyCharIndex + alphabet.length) % alphabet.length;
